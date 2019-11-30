@@ -24,3 +24,4 @@ Iga inimene andis 100% oma võimete piiril, lihtsalt mõni on andekam, kui teine
 2. Töö alustamine
 # Mida uut õppisime?
 * github'i efektiivsemalt kasutama
+* Teiste veebilehtede integreerimist
