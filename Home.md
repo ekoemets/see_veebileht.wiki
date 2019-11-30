@@ -11,6 +11,7 @@ PS! Tegelt veits nali ikka.
 3. Üldise info leht- Jakob Univer
 4. Suhtlusportaal- Emil Koemets
 5. Keerlev maakera- Marvin Vihman
+
 Iga inimene andis 100% oma võimete piiril, lihtsalt mõni on andekam, kui teine.
 # Kasutatud materjal
 * Oma pea
