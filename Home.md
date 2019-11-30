@@ -19,6 +19,7 @@ Iga inimene andis 100% oma võimete piiril, lihtsalt mõni on andekam, kui teine
 * Stackoverflow
 * w3schools
 * Arvutigraafika kodutöö
+* https://html5boilerplate.com/
 # Raskusi valmistas
 1. Teema valimine
 2. Töö alustamine
