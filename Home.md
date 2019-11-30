@@ -25,3 +25,4 @@ Iga inimene andis 100% oma võimete piiril, lihtsalt mõni on andekam, kui teine
 # Mida uut õppisime?
 * github'i efektiivsemalt kasutama
 * Teiste veebilehtede integreerimist
+* CSS gridi kasutamist
