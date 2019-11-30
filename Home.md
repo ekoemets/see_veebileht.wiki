@@ -1,5 +1,6 @@
 # Projektist
 Infoleht, kus kirjas ainult tõsi, inimestele, kes ei allu lääne ühiskonna sotsiaalsetele normidele.
+
 PS! Tegelt veits nali ikka.
 # Meeskond
 * Emil Koemets
