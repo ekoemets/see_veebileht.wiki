@@ -22,3 +22,5 @@ Iga inimene andis 100% oma võimete piiril, lihtsalt mõni on andekam, kui teine
 # Raskusi valmistas
 1. Teema valimine
 2. Töö alustamine
+# Mida uut õppisime?
+* github'i efektiivsemalt kasutama
