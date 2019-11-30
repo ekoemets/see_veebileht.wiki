@@ -18,6 +18,7 @@ Iga inimene andis 100% oma võimete piiril, lihtsalt mõni on andekam, kui teine
 * Oma pea
 * Stackoverflow
 * w3schools
+* Arvutigraafika kodutöö
 # Raskusi valmistas
 1. Teema valimine
 2. 
